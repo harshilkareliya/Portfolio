@@ -4,6 +4,8 @@ import { SectionTitle } from "@/components/portfolio/SectionTitle";
 import { GlassCard } from "@/components/portfolio/GlassCard";
 import { skillCategories } from "@/data/portfolio";
 
+
+
 export function Skills() {
   return (
     <Section id="skills">
@@ -28,24 +30,20 @@ export function Skills() {
                 <span className={`h-2 w-12 rounded-full bg-gradient-to-r ${cat.accent}`} />
               </div>
 
-              <div className="mt-5 space-y-4">
-                {cat.skills.map((s) => (
-                  <div key={s.name}>
-                    <div className="flex items-center justify-between text-sm">
-                      <span className="text-white/90">{s.name}</span>
-                      <span className="font-mono text-xs text-white/60">{s.level}%</span>
+              <div className="mt-5 grid gap-3">
+                {cat.skills.map((s) => {
+                  const Icon = s.icon;
+
+                  return (
+                    <div
+                      key={s.name}
+                      className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white/90 shadow-sm transition hover:-translate-y-0.5 hover:bg-white/10"
+                    >
+                      <Icon className="h-5 w-5 text-cyan-300" />
+                      <span>{s.name}</span>
                     </div>
-                    <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-white/5">
-                      <motion.div
-                        initial={{ width: 0 }}
-                        whileInView={{ width: `${s.level}%` }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 1, ease: "easeOut" }}
-                        className={`h-full rounded-full bg-gradient-to-r ${cat.accent}`}
-                      />
-                    </div>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             </GlassCard>
           </motion.div>

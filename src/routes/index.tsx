@@ -52,9 +52,9 @@ function Home() {
         <Projects />
         <Experience />
         <Certificates />
-        <GithubDashboard />
-        <Achievements />
-        <Testimonials />
+        {/* <GithubDashboard /> */}
+        {/* <Achievements /> */}
+        {/* <Testimonials /> */}
         <Contact />
       </main>
       <Footer />

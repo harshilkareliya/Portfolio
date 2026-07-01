@@ -3,6 +3,44 @@
 // Edit anything here and the UI will update automatically.
 // ============================================================
 
+import type { IconType } from "react-icons";
+
+import {
+  SiPython,
+  SiMysql,
+  SiGit,
+  SiGithub,
+  SiNumpy,
+  SiPandas,
+  SiScikitlearn,
+  SiTensorflow,
+  SiKeras,
+  SiLangchain,
+  // RiOpenaiFill ,
+  SiHuggingface,
+  SiDocker,
+  SiFastapi,
+  SiStreamlit,
+  SiRender,
+  SiVercel,
+  SiGithubactions,
+  // SiVisualstudiocode,
+  SiJupyter,
+  SiGooglecolab,
+  SiPostman,
+} from "react-icons/si";
+
+import { RiOpenaiFill } from "react-icons/ri";
+import { VscVscode } from "react-icons/vsc";
+
+import {
+  FaChartBar,
+  FaBrain,
+  FaRobot,
+} from "react-icons/fa";
+
+import { TbVector } from "react-icons/tb";
+
 export const personal = {
   name: "HK",
   fullName: "Harshil Kareliya",
@@ -14,11 +52,11 @@ export const personal = {
   github: "https://github.com/harshilkareliya",
   linkedin: "https://www.linkedin.com/in/harshil-kareliya-b36a2b294/",
   resumeUrl: "/Harshil_Kareliya_Resume.pdf",
-  roles: ["AI Engineer", "Machine Learning Enthusiast"],
+  roles: ["AI Enthusiast", "ML Developer"],
 };
 
 export const stats = [
-  { value: "20+", label: "Projects" },
+  { value: "10+", label: "Projects" },
   { value: "5+", label: "Certificates" },
   { value: "15+", label: "Repositories" },
   { value: "30+", label: "Technologies" },
@@ -31,10 +69,11 @@ export const interests = [
   "NLP",
   "Generative AI",
   "LLMs",
+  "RAG",
   "AI Automation",
 ];
 
-export type Skill = { name: string; level: number };
+export type Skill = { name: string; icon: IconType };
 export type SkillCategory = { category: string; accent: string; skills: Skill[] };
 
 export const skillCategories: SkillCategory[] = [
@@ -42,64 +81,87 @@ export const skillCategories: SkillCategory[] = [
     category: "Programming",
     accent: "from-sky-400 to-blue-500",
     skills: [
-      { name: "Python", level: 95 },
-      { name: "SQL", level: 85 },
-      { name: "Git", level: 90 },
-      { name: "GitHub", level: 92 },
+      { name: "Python", icon: SiPython },
+      { name: "SQL", icon: SiMysql },
+      { name: "Git", icon: SiGit },
+      { name: "GitHub", icon: SiGithub },
     ],
   },
   {
     category: "Data Science",
     accent: "from-cyan-400 to-teal-500",
     skills: [
-      { name: "NumPy", level: 92 },
-      { name: "Pandas", level: 93 },
-      { name: "Matplotlib", level: 88 },
+      { name: "NumPy", icon: SiNumpy },
+      { name: "Pandas", icon: SiPandas },
+      { name: "Data Analysis", icon: FaChartBar },
+      { name: "Data Visualization", icon: FaChartBar },
+      { name: "Feature Engineering", icon: FaBrain },
     ],
   },
   {
     category: "Machine Learning",
     accent: "from-indigo-400 to-violet-500",
     skills: [
-      { name: "Scikit-Learn", level: 90 },
-      { name: "XGBoost", level: 85 },
+      { name: "Scikit-Learn", icon: SiScikitlearn },
+      { name: "XGBoost", icon: FaBrain },
+      { name: "Preprocessing Pipeline", icon: FaRobot },
+      { name: "Predictive Models", icon: FaBrain },
     ],
   },
   {
     category: "Deep Learning",
     accent: "from-violet-400 to-fuchsia-500",
     skills: [
-      { name: "TensorFlow", level: 88 },
-      { name: "Keras", level: 88 },
-      { name: "PyTorch", level: 84 },
+      { name: "TensorFlow", icon: SiTensorflow },
+      { name: "Keras", icon: SiKeras },
+      { name: "ANN", icon: FaBrain },
+      { name: "CNN", icon: FaRobot },
     ],
   },
   {
     category: "Generative AI",
     accent: "from-fuchsia-400 to-pink-500",
     skills: [
-      { name: "LangChain", level: 90 },
-      { name: "LangGraph", level: 82 },
-      { name: "OpenAI API", level: 92 },
-      { name: "RAG", level: 90 },
-      { name: "Embeddings", level: 88 },
-      { name: "Vector DBs", level: 85 },
-      { name: "HuggingFace", level: 86 },
+      { name: "LangChain", icon: SiLangchain },
+      { name: "OpenAI API", icon: RiOpenaiFill },
+      { name: "RAG", icon: TbVector },
+      { name: "Embeddings", icon: TbVector },
+      { name: "Vector DBs", icon: TbVector },
+      { name: "HuggingFace", icon: SiHuggingface },
     ],
   },
   {
     category: "Deployment",
     accent: "from-blue-400 to-cyan-500",
     skills: [
-      { name: "FastAPI", level: 90 },
-      { name: "Docker", level: 82 },
-      { name: "Streamlit", level: 92 },
-      { name: "Render", level: 85 },
-      { name: "Vercel", level: 88 },
-      { name: "GitHub Pages", level: 90 },
+      { name: "FastAPI", icon: SiFastapi },
+      { name: "Docker", icon: SiDocker },
+      { name: "Streamlit", icon: SiStreamlit },
+      { name: "Render", icon: SiRender },
+      { name: "Vercel", icon: SiVercel },
+      { name: "GitHub Pages", icon: SiGithubactions },
+    ],
+  },
+  {
+    category: "Automation",
+    accent: "from-amber-400 to-orange-500",
+    skills: [
+      { name: "CI/CD Pipeline", icon: SiGithubactions },
+      { name: "GitHub Actions", icon: SiGithubactions },
+    ],
+  },
+  {
+    category: "Other Tools",
+    accent: "from-green-400 to-lime-500",
+    skills: [
+      { name: "VS Code", icon: VscVscode },
+      { name: "Jupyter Notebook", icon: SiJupyter },
+      { name: "Google Colab", icon: SiGooglecolab },
+      { name: "Postman", icon: SiPostman },
     ],
   },
 ];
+
 
 export type Project = {
   title: string;
@@ -112,65 +174,35 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "AI Resume Analyzer",
+    title: "QA Chatbot using RAG",
     description:
-      "An LLM-powered tool that scores resumes against job descriptions, highlights gaps, and suggests improvements.",
-    tech: ["Python", "LangChain", "OpenAI", "Streamlit"],
-    image:
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    github: "https://github.com/harshilkareliya",
-    demo: "https://example.com",
-  },
-  {
-    title: "ChatPDF using RAG",
-    description:
-      "Conversational interface over PDFs using retrieval-augmented generation with vector search and citations.",
-    tech: ["LangChain", "FAISS", "OpenAI", "FastAPI"],
+      "Conversational interface over PDFs,Docs,Txt using retrieval-augmented generation with vector search and citations.",
+    tech: ["LangChain", "FAISS", "Gemini", "HuggingFace"],
     image:
       "https://images.unsplash.com/photo-1526378722484-bd91ca387e72?auto=format&fit=crop&w=1200&q=80",
-    github: "https://github.com/harshilkareliya",
+    github: "https://github.com/harshilkareliya/qa_chatbot",
     demo: "https://example.com",
   },
-  {
-    title: "Medical AI Chatbot",
-    description:
-      "Domain-tuned LLM assistant providing safe, context-aware medical Q&A with guardrails and source attribution.",
-    tech: ["LLMs", "RAG", "HuggingFace", "FastAPI"],
-    image:
-      "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80",
-    github: "https://github.com/harshilkareliya",
-    demo: "https://example.com",
-  },
-  {
-    title: "Sentiment Analysis",
-    description:
-      "Transformer-based sentiment classifier with real-time streaming inference and analytics dashboard.",
-    tech: ["PyTorch", "Transformers", "FastAPI"],
-    image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
-    github: "https://github.com/harshilkareliya",
-    demo: "https://example.com",
-  },
-  {
-    title: "House Price Prediction",
-    description:
-      "Gradient-boosted regression model with feature engineering pipeline and SHAP-based explainability.",
-    tech: ["XGBoost", "Pandas", "Scikit-Learn"],
-    image:
-      "https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=1200&q=80",
-    github: "https://github.com/harshilkareliya",
-    demo: "https://example.com",
-  },
-  {
-    title: "Image Classification",
-    description:
-      "CNN trained on a custom dataset achieving 96% accuracy, served via FastAPI with a Streamlit demo.",
-    tech: ["TensorFlow", "Keras", "Streamlit"],
-    image:
-      "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-    github: "https://github.com/harshilkareliya",
-    demo: "https://example.com",
-  },
+  // {
+  //   title: "House Price Prediction",
+  //   description:
+  //     "Gradient-boosted regression model with feature engineering pipeline and SHAP-based explainability.",
+  //   tech: ["XGBoost", "Pandas", "Scikit-Learn"],
+  //   image:
+  //     "https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=1200&q=80",
+  //   github: "https://github.com/harshilkareliya",
+  //   demo: "https://example.com",
+  // },
+  // {
+  //   title: "Image Classification",
+  //   description:
+  //     "CNN trained on a custom dataset achieving 96% accuracy, served via FastAPI with a Streamlit demo.",
+  //   tech: ["TensorFlow", "Keras", "Streamlit"],
+  //   image:
+  //     "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
+  //   github: "https://github.com/harshilkareliya",
+  //   demo: "https://example.com",
+  // },
 ];
 
 export type TimelineItem = { year: string; title: string; description: string };
@@ -212,7 +244,7 @@ export const githubStats = {
 };
 
 export const achievements = [
-  { value: 20, suffix: "+", label: "AI Projects" },
+  { value: 10, suffix: "+", label: "AI Projects" },
   { value: 1000, suffix: "+", label: "Commits" },
   { value: 5, suffix: "+", label: "Certificates" },
   { value: 1, suffix: "", label: "Open Source Contributor" },

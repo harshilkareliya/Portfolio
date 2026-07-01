@@ -20,14 +20,14 @@ export function About() {
         >
           <div className="absolute inset-0 rounded-3xl bg-gradient-brand opacity-30 blur-2xl" />
           <div className="glass-strong relative h-full w-full overflow-hidden rounded-3xl">
+            <img
+              src="/Ai_avtar.png"
+              alt="AI Avatar"
+              className="absolute inset-0 h-full w-full object-cover"
+            />
             <div className="absolute inset-0 grid-bg opacity-40" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#0B1120] via-transparent to-transparent" />
-            <div className="absolute inset-0 grid place-items-center">
-              <div className="relative grid h-44 w-44 place-items-center rounded-full bg-gradient-brand shadow-glow animate-float">
-                <span className="font-display text-5xl font-bold text-white">HK</span>
-                <span className="absolute inset-0 rounded-full ring-2 ring-white/30 animate-pulse-glow" />
-              </div>
-            </div>
+            <div className="absolute inset-0 rounded-3xl ring-2 ring-white/10" />
             <div className="absolute bottom-4 left-4 right-4 rounded-2xl border border-white/10 bg-black/40 p-3 backdrop-blur">
               <div className="text-sm font-semibold text-white">{personal.fullName}</div>
               <div className="text-xs text-cyan-300">{personal.title} · {personal.location}</div>
